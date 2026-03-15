@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-brand-purple-light: #f3e8ff;
+  --color-brand-purple-medium: #a855f7;
+  --color-brand-purple-dark: #6b21a8;
+  --color-brand-purple-deep: #4c1d95;
+  --color-brand-lilac: #d8b4fe;
+  
+  --font-sans: "Inter", "Outfit", ui-sans-serif, system-ui;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    font-feature-settings: "cv02", "cv05", "cv11";
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  h1, h2, h3, h4 {
+    @apply font-bold tracking-tight text-brand-purple-deep;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+  
+  .btn-primary {
+    @apply bg-brand-purple-dark text-white px-6 py-3 rounded-full font-semibold transition-all hover:bg-brand-purple-deep hover:scale-105 active:scale-95 shadow-lg shadow-purple-200;
+  }
+
+  .btn-outline {
+    @apply border-2 border-brand-purple-dark text-brand-purple-dark px-6 py-3 rounded-full font-semibold transition-all hover:bg-brand-purple-light hover:scale-105 active:scale-95;
+  }
+}
+
+/* Scroll reveal helper */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
 }

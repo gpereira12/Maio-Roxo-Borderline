@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Maio Roxo - Conscientização sobre o Transtorno de Personalidade Borderline
 
-## Getting Started
+Este projeto é uma Landing Page dedicada à campanha **Maio Roxo**, focada na conscientização e disseminação de informações sobre o **Transtorno de Personalidade Borderline (TPB)**.
 
-First, run the development server:
+O objetivo é oferecer um espaço informativo e acolhedor, trazendo dados, vídeos e recursos para ajudar pessoas que convivem com o transtorno, seus familiares e a sociedade em geral a entenderem melhor essa condição mental.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Tecnologias
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Este projeto foi desenvolvido com:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- [Next.js](https://nextjs.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Firebase Hosting](https://firebase.google.com/docs/hosting)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📖 Destaques
 
-## Learn More
+- **Página de Conscientização:** Conteúdo focado em educação sobre TPB.
+- **Seção de Vídeos:** Galeria de vídeos informativos.
+- **Links Úteis:** Acesso a livros e materiais complementares sobre o tema.
+- **SEO & AEO:** Implementação de Schema.org para melhor indexação e busca assistida.
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Como executar localmente
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/gpereira12/Maio-Roxo-Borderline.git
+   ```
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+3. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+4. Acesse `http://localhost:3000` no seu navegador.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Projeto desenvolvido para fins de utilidade pública e conscientização social.
