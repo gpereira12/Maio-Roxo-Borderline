@@ -20,13 +20,13 @@ export default function VideoSection() {
             </p>
           </motion.div>
 
-          <div className="grid lg:grid-cols-3 gap-12 items-start">
+          <div className="grid md:grid-cols-2 gap-8 items-start">
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="lg:col-span-2 relative aspect-video rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl shadow-purple-200 border-8 border-white group"
+              className="relative aspect-video rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl shadow-purple-200 border-8 border-white group"
             >
               <iframe
                 className="absolute inset-0 w-full h-full"
@@ -39,56 +39,72 @@ export default function VideoSection() {
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.8, delay: 0.4 }}
-              className="bg-brand-purple-light/30 p-8 rounded-[2rem] border border-brand-purple-medium/10 flex flex-col"
+              transition={{ duration: 0.8, delay: 0.3 }}
+              className="relative aspect-video rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl shadow-purple-200 border-8 border-white group"
             >
-              <div className="flex items-center gap-4 mb-6">
-                <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-white shadow-md flex-shrink-0">
-                  <img 
-                    src="/assets/vereador_william_lago.png" 
-                    alt="Foto Vereador William Lago" 
-                    className="w-full h-full object-cover scale-110"
-                  />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-brand-purple-deep leading-tight">William Lago</h3>
-                  <span className="text-[10px] uppercase tracking-wider font-bold text-brand-purple-medium">Vereador Autor</span>
-                </div>
-              </div>
-
-              <div className="text-sm text-slate-600 space-y-4 flex-grow">
-                <p>
-                  Advogado e eleito vereador por Santo André com expressiva votação, William Lago é o autor do Projeto de Lei que institui o Maio Roxo na cidade.
-                </p>
-                <p>
-                  Especialista em Processo Civil (PUC-SP), sua atuação é marcada pela defesa da família e pautas essenciais de saúde mental.
-                </p>
-              </div>
-
-              <div className="mt-8 flex flex-col gap-3">
-                <a 
-                  href="https://santoandre.splonline.com.br/Arquivo/Documents/PL/61422-202504221720093826078E4XUU(2406).pdf" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="w-full py-3 bg-brand-purple-dark text-white rounded-xl text-center text-xs font-bold hover:bg-brand-purple-deep transition-all shadow-lg shadow-purple-900/10 flex items-center justify-center gap-2"
-                >
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                  Baixar Projeto de Lei
-                </a>
-                <a 
-                  href="https://santoandre.splonline.com.br/spl/parlamentar.aspx?id=58" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="text-center text-[10px] text-slate-500 font-bold hover:text-brand-purple-dark transition-colors"
-                >
-                  Ver Perfil Parlamentar completo
-                </a>
-              </div>
+              <iframe
+                className="absolute inset-0 w-full h-full"
+                src="https://www.youtube.com/embed/Eku3BEEUbFE"
+                title="Conscientização Maio Roxo"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              ></iframe>
             </motion.div>
           </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.5 }}
+            className="mt-16 bg-brand-purple-light/30 p-8 md:p-12 rounded-[3rem] border border-brand-purple-medium/10 max-w-3xl mx-auto"
+          >
+            <div className="flex flex-col md:flex-row items-center gap-8">
+              <div className="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border-4 border-white shadow-xl flex-shrink-0">
+                <img 
+                  src="/assets/vereador_william_lago.png" 
+                  alt="Foto Vereador William Lago" 
+                  className="w-full h-full object-cover scale-110"
+                />
+              </div>
+              <div className="flex-grow text-center md:text-left">
+                <div className="mb-4">
+                  <h3 className="text-2xl md:text-3xl font-bold text-brand-purple-deep leading-tight">William Lago</h3>
+                  <span className="text-xs uppercase tracking-widest font-bold text-brand-purple-medium">Vereador Autor do Projeto de Lei</span>
+                </div>
+                
+                <div className="text-slate-600 space-y-4 mb-8">
+                  <p>
+                    Advogado e vereador por Santo André, William Lago é o autor do Projeto de Lei que institui o Maio Roxo na cidade, garantindo pautas essenciais de saúde mental e o suporte adequado à comunidade.
+                  </p>
+                </div>
+
+                <div className="flex flex-col sm:flex-row gap-4 items-center justify-center md:justify-start">
+                  <a 
+                    href="https://santoandre.splonline.com.br/Arquivo/Documents/PL/61422-202504221720093826078E4XUU(2406).pdf" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="w-full sm:w-auto px-8 py-3 bg-brand-purple-dark text-white rounded-xl text-center text-sm font-bold hover:bg-brand-purple-deep transition-all shadow-lg shadow-purple-900/10 flex items-center justify-center gap-2"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    Baixar Projeto de Lei
+                  </a>
+                  <a 
+                    href="https://santoandre.splonline.com.br/spl/parlamentar.aspx?id=58" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="text-sm text-slate-500 font-bold hover:text-brand-purple-dark transition-colors"
+                  >
+                    Ver Perfil Parlamentar
+                  </a>
+                </div>
+              </div>
+            </div>
+          </motion.div>
           
           <motion.div 
             initial={{ opacity: 0 }}
